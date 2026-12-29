@@ -44,6 +44,8 @@ The publisher took Nature, SpringerLink and other systems offline after finding 
 
 The repository's status notice announced an outage over the winter break, with gradual restoration expected in the week of 4 January 2027. It gives no cause, and no attack or data loss has been confirmed. [Harvard Dataverse status page](https://support.dataverse.harvard.edu/status); [CASRAI](https://casrai.org/news/harvard-dataverse-offline-january-2027)
 
+The Harvard Crimson, the university's student newspaper, reported that a Harvard spokesperson later said Dataverse was taken offline because of cybersecurity risks. It also reported speculation linking the outage to allegations of fabricated data, and noted there was no evidence for this. [The Harvard Crimson, 29 December 2026](https://www.thecrimson.com/article/2026/12/29/harvard-research-shutdown-cybersecurity/)
+
 **Lesson:** a deposit can be unreachable even when nothing has been lost. Keep a second route to the data.
 
 ## Worked example: an audit release
