@@ -120,5 +120,3 @@ Paul Rekaris, Independent researcher. [ORCID 0009-0000-1338-9578](https://orcid.
 ## Licence
 
 Text and templates: CC BY 4.0. Scripts: MIT. See [LICENSE](LICENSE).
-
-29 December, 2026
