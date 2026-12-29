@@ -1,0 +1,2 @@
+# Keep line endings unchanged so that hashes match on every system
+example/files/** -text
