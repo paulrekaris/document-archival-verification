@@ -53,7 +53,7 @@ Release types follow [versioning](VERSIONING.md).
 ## Phase 3: Confirm and store (when required)
 
 - [ ] **Upgrade the proof** after some hours. Run `ots upgrade <file>.ots`, or drop the `.ots` and then the file into opentimestamps.org. Dropping in only the file creates a new stamp. Keep both pending and upgraded proofs [17]. For a public file, publish the upgraded proof too.
-- [ ] **Record the block.** Run `ots info <file>.ots`. It may list more than one Bitcoin block. Note the lowest block number and the transaction ID shown just above it. Look up that block in a block explorer for its hash and time.
+- [ ] **Record the block.** Run `ots info <file>.ots`. It may list more than one Bitcoin block. Note the lowest block number and the transaction ID shown above it. Look up that block in a block explorer for its hash and time.
 - [ ] **Store on Arweave** (optional, public files). Upload the same file. There is a one-time fee, although some services upload very small files free. Record the data transaction ID, not the metadata transaction.
 - [ ] **Verify.** Download a stored copy, compare its hash, and check the proof. `ots verify` requires a local Bitcoin node; the website does not. A new Arweave upload may take days to download, so record the check as pending.
 
@@ -66,4 +66,4 @@ Release types follow [versioning](VERSIONING.md).
 - [ ] **Complete** `archive-record.md` with identifiers, dates and links [31, 32].
 - [ ] **Name screenshots** by type and date, for example `bitcoin-timestamp-verification-YYYY-MM-DD.png`.
 - [ ] **Back up** the file, any proofs and screenshots in at least 2 separate locations [13, 18].
-- [ ] **Review** links and hashes once a year.
+- [ ] **Review** links and hashes at least once a year. Check copies on hard drives about every 6 months [27].

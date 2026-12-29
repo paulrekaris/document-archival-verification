@@ -16,6 +16,7 @@
 | Software Heritage ID (SWHID) | |
 | Arweave data transaction ID | |
 | Download-back hash matched (date) | |
+| Independent verification (date, verifier, result) | |
 | DOI or deposit IDs | |
 | Web capture addresses | |
 | Backup locations | |

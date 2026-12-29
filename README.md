@@ -31,7 +31,7 @@ To let any reader confirm 3 things about a file: that it is the version cited, t
 
 ## Description
 
-The method freezes a file, calculates its SHA-256 hash [1], anchors proof of that hash to the Bitcoin blockchain through OpenTimestamps [2, 3], and keeps copies with several independent custodians [4]. The document itself is not placed on the Bitcoin blockchain.
+The method freezes a file, calculates its SHA-256 hash [1], anchors proof of that hash to the Bitcoin blockchain through OpenTimestamps [2, 3], and keeps copies with several independent custodians [4]. The document itself is not placed on the Bitcoin blockchain. It uses established tools and practices. It is not a new preservation method or a full preservation system.
 
 ## Documents it suits
 
@@ -94,6 +94,9 @@ Researchers, records and governance staff, auditors, journalists, community orga
 - Preservation is not independent review.
 - Do not upload personal, confidential or third party material to permanent or public storage.
 - Legal admissibility depends on the jurisdiction and the facts. Get advice if it matters.
+- It cannot tell whether a file was false or altered before it was hashed.
+- A published hash or proof does not reveal a document, but anyone with a possible copy can test whether it matches.
+- For large or institutional collections, consider a package format or system such as BagIt [37] or Archivematica.
 
 ## Quick start
 
