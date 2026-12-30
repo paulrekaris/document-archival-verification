@@ -90,7 +90,7 @@ Researchers, records and governance staff, auditors, journalists, community orga
 
 - A timestamp shows that a file existed in a given form by a given time. It does not show that its contents are correct, who wrote it or that it is lawful to publish.
 - Each proof covers one file only.
-- No copy is guaranteed to stay available.
+- No copy is guaranteed to stay available. "Permanent storage" means an intention to keep a copy indefinitely, not a promise that any storage system, archive or access point will last [24, 25].
 - Preservation is not independent review.
 - Do not upload personal, confidential or third party material to permanent or public storage.
 - Legal admissibility depends on the jurisdiction and the facts. Get advice if it matters.
