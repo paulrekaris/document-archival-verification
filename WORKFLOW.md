@@ -29,8 +29,8 @@ Release types follow [versioning](VERSIONING.md).
 - [ ] **Set the version** number and date. Update the change log and release notes.
 - [ ] **Reserve the DOI** if the file needs to contain it. Start a Zenodo draft, get the DOI without publishing, and add it to the file. The automatic link from GitHub cannot reserve a DOI in advance.
 - [ ] **Check links** and remove placeholder text.
-- [ ] **Record the source** of any file you received, such as an FOI release, a decision or a submission. Hash it when you receive it, and record the hash, the date and time in UTC, and where it came from. If you publish a redacted copy, hash both and record which one is cited and how the redacted copy differs.
-- [ ] **Choose one licence** for the release. Apply it on every platform, and check each deposit after it goes live.
+- [ ] **Record the source** of any file you received, such as an FOI release, a decision or a submission. Hash it when you receive it, and record the hash, the date and time in UTC, and where it came from [18, 28]. If you publish a redacted copy, hash both and record which one is cited and how the redacted copy differs.
+- [ ] **Choose one licence** for the release. Apply it on every platform, and check each deposit after it goes live [30].
 
 ## Phase 2: Release (always)
 
@@ -54,7 +54,7 @@ Release types follow [versioning](VERSIONING.md).
 
 ## Phase 3: Confirm and store (when required)
 
-- [ ] **Upgrade the proof** after some hours. Run `ots upgrade <file>.ots`, or drop the `.ots` and then the file into opentimestamps.org. Dropping in only the file creates a new stamp. Keep both pending and upgraded proofs [17]. For a public file, publish the upgraded proof too. A pending proof is provisional: it depends on the public calendar servers and shows no Bitcoin block. Treat the upgraded proof as the durable record. The client sends the hash to several public calendar servers and treats the stamp as made when at least 2 reply. If a server cannot be reached when you upgrade, try again later. Keep the pending proof until the upgrade works, and do not delete it. If no calendar can be reached for a long time, stamp the file again and record the later date.
+- [ ] **Upgrade the proof** after some hours. Run `ots upgrade <file>.ots`, or drop the `.ots` and then the file into opentimestamps.org. Dropping in only the file creates a new stamp. Keep both pending and upgraded proofs [17]. For a public file, publish the upgraded proof too. A pending proof is provisional: it depends on the public calendar servers and shows no Bitcoin block. Treat the upgraded proof as the durable record. The client sends the hash to several public calendar servers and treats the stamp as made when at least 2 reply [17]. If a server cannot be reached when you upgrade, try again later. Keep the pending proof until the upgrade works, and do not delete it. If no calendar can be reached for a long time, stamp the file again and record the later date.
 - [ ] **Record the block.** Run `ots info <file>.ots`. It may list more than one Bitcoin block. Note the lowest block number and the transaction ID shown above it. Look up that block in a block explorer for its hash and time.
 - [ ] **Store on Arweave** (optional, public files). Upload the same file. There is a one-time fee, although some services upload very small files free. Record the data transaction ID, not the metadata transaction.
 - [ ] **Verify.** Download a stored copy, compare its hash, and check the proof. `ots verify` requires a local Bitcoin node; the website does not. A new Arweave upload may take days to download, so record the check as pending.

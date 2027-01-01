@@ -6,6 +6,7 @@
 | ISO 14721:2025 (OAIS) [25] | Ingest, storage and access of identified versions |
 | FIPS 180-4 [1] | SHA-256 |
 | RFC 3161 [26] | Alternative timestamping through a trusted authority |
+| RFC 4998 [39] | Renewing evidence of existence when a hash algorithm weakens |
 | BagIt, RFC 8493 [37] | Packaging files with checksum manifests, for larger collections |
 | PREMIS 3.0 [38] | Fuller preservation metadata than the archive record |
 | NDSA Levels of Digital Preservation [13] | Copies, integrity, control, metadata |
@@ -63,5 +64,8 @@ The method is consistent with these. It does not claim certification or full con
 36. ISO 19011:2026. Guidelines for auditing management systems. https://www.iso.org/standard/88984.html
 37. Kunze, J., Littman, J., Madden, E., Scancella, J., & Adams, C. (2018). *The BagIt File Packaging Format (V1.0)* (RFC 8493). https://www.rfc-editor.org/rfc/rfc8493
 38. Library of Congress. (2015). *PREMIS Data Dictionary for Preservation Metadata*, Version 3.0. https://www.loc.gov/standards/premis/v3/
+39. Gondrom, T., Brandner, R., & Pordesch, U. (2007). *Evidence Record Syntax (ERS)* (RFC 4998). https://www.rfc-editor.org/rfc/rfc4998
+40. Harvard Library Innovation Lab. (n.d.). *About Perma.cc*. https://perma.cc/about
+41. ArchiveBox. (n.d.). *ArchiveBox*. https://pypi.org/project/archivebox
 
 Further reading: Haber, S., & Stornetta, W. S. (1991). How to time-stamp a digital document. https://doi.org/10.1007/BF00196791. Weilbach, W. T., & Motara, Y. M. (2019). Applying distributed ledger technology to digital evidence integrity. https://www.scielo.org.za/j/arj/a/kbrtq3J7PNnBkmYwNzQQYNs/?lang=en

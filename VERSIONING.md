@@ -16,5 +16,5 @@ Numbers in square brackets refer to the [references](STANDARDS.md#references).
 - Repository records are snapshots. Refresh them at releases, or sooner for a material error.
 - On Zenodo, use a new version for a file change. An owner can also make minor corrections to files under the same DOI, if the edit starts within 30 days of publication and is published within 45 days [23]. Metadata can be edited without a new version.
 - A DOI therefore does not show that a file is unchanged. Check the file against its hash.
-- Each version's archive record names the version it replaces and the version that replaces it. Keep earlier records.
-- If SHA-256 is ever considered too weak, hash the same file with a stronger algorithm and stamp that hash as a new proof. Keep the original proof, which still shows the earlier date.
+- Each version's archive record names the version it replaces and the version that replaces it [22, 34]. Keep earlier records.
+- If SHA-256 is ever considered too weak, hash the same file with a stronger algorithm and stamp that hash as a new proof. Keep the original proof, which still shows the earlier date [39].

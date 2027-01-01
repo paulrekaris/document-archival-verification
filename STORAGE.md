@@ -10,7 +10,7 @@ Numbers in square brackets refer to the [references](STANDARDS.md#references).
 3. Spread custodians across organisations and countries.
 4. Prefer deaccession (withdrawal that leaves a public notice) over deletion, so a DOI still resolves.
 5. Never rely on a DOI alone to establish a file's contents.
-6. Give every copy of a release the same licence, and check it after each deposit.
+6. Give every copy of a release the same licence, and check it after each deposit [30].
 
 Costs, licences and terms change. Check each platform's current terms before depositing.
 
@@ -38,7 +38,7 @@ Private documents: use only OpenTimestamps and storage you control.
 
 ## Minimum set
 
-Each copy needs checking every year, so add a platform only if you will keep checking it.
+Each copy needs checking every year [13, 27], so add a platform only if you will keep checking it.
 
 | Document | Minimum | Optional |
 |---|---|---|
