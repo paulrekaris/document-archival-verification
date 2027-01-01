@@ -14,8 +14,9 @@ Changes on the main branch since 1.0.0. They are not yet in a Zenodo version.
 - Added guidance on unreachable calendar servers when upgrading a proof.
 - Added package location and proof version fields to the review record.
 - Added references for hash renewal, Perma.cc and ArchiveBox, and tagged new text with existing references.
+- Added a reference for the Wayback Machine.
 
-Commits: [c98b995](https://github.com/paulrekaris/document-archival-verification/commit/c98b995), [2256b39](https://github.com/paulrekaris/document-archival-verification/commit/2256b39), [ae23ab2](https://github.com/paulrekaris/document-archival-verification/commit/ae23ab2)
+Commits: [c98b995](https://github.com/paulrekaris/document-archival-verification/commit/c98b995), [2256b39](https://github.com/paulrekaris/document-archival-verification/commit/2256b39), [ae23ab2](https://github.com/paulrekaris/document-archival-verification/commit/ae23ab2), [14e23a8](https://github.com/paulrekaris/document-archival-verification/commit/14e23a8)
 
 ### 30 December 2026
 

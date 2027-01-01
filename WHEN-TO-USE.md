@@ -16,7 +16,7 @@ A timestamp does not show that the contents are correct, who wrote the file, or 
 |---|---|---|---|
 | OpenTimestamps alone [2, 3] | A file existed by a Bitcoin block time and is unchanged | Give guidance on copies, citation or versions | You only need the date proof |
 | Data repository DOI [7] and published SHA-256 [1] | A file is the version cited and has not changed | Give a date that does not rest on the repository's own record | Ordinary citation integrity is enough |
-| Web archiving tools such as Perma.cc [40], ArchiveBox [41] and the Wayback Machine | What a web page showed when it was captured | Cover documents you release yourself | You are preserving web pages |
+| Web archiving tools such as Perma.cc [40], ArchiveBox [41] and the Wayback Machine [42] | What a web page showed when it was captured | Cover documents you release yourself | You are preserving web pages |
 | Institutional practice: OAIS systems [25], LOCKSS [4] and the NDSA levels [13] | Fixity, several independent copies and access under policy | Offer a short checklist for an individual | An archive or records office already has the infrastructure |
 | This method | The version cited, that it is unchanged since hashing, that it existed by the block time, and where the copies are | Act as a full preservation system, or guarantee that any copy lasts | An individual or small group wants the combination, with the limits stated |
 

@@ -67,5 +67,6 @@ The method is consistent with these. It does not claim certification or full con
 39. Gondrom, T., Brandner, R., & Pordesch, U. (2007). *Evidence Record Syntax (ERS)* (RFC 4998). https://www.rfc-editor.org/rfc/rfc4998
 40. Harvard Library Innovation Lab. (n.d.). *About Perma.cc*. https://perma.cc/about
 41. ArchiveBox. (n.d.). *ArchiveBox*. https://pypi.org/project/archivebox
+42. Internet Archive. (n.d.). *Wayback Machine general information*. https://help.archive.org/help/wayback-machine-general-information/
 
 Further reading: Haber, S., & Stornetta, W. S. (1991). How to time-stamp a digital document. https://doi.org/10.1007/BF00196791. Weilbach, W. T., & Motara, Y. M. (2019). Applying distributed ledger technology to digital evidence integrity. https://www.scielo.org.za/j/arj/a/kbrtq3J7PNnBkmYwNzQQYNs/?lang=en

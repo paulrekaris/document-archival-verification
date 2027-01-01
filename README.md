@@ -62,7 +62,7 @@ Researchers, records and governance staff, auditors, journalists, community orga
 | Data repository | Preserves evidence or datasets | Harvard Dataverse, Mendeley Data [8, 9] | Can the evidence be reused? | Own terms on licensing and removal |
 | Scholarly preprint | Makes work findable | SSRN, SocArXiv | Can it be found and read? | Moderation is not peer review [10] |
 | National collection | Preserves material of national value | National Library of Australia: National edeposit and Australian Web Archive [11] | Will a public institution keep it? | Web capture is at the Library's choice |
-| Web capture | Shows what was published | Wayback Machine | What did the page show? | Capture may be incomplete |
+| Web capture | Shows what was published | Wayback Machine [42] | What did the page show? | Capture may be incomplete |
 | Source code archive | Preserves repository and history | Software Heritage [12] | Will the code history survive? | Captures only up to the visit |
 | Local backup | Keeps control with the owner | 2 or more devices and locations [13] | What if every service fails? | Needs periodic checking |
 
