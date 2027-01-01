@@ -19,6 +19,26 @@ Rekaris, P. (2026). *Document Archival and Timestamp Verification* (Version 1.0.
 
 Machine readable metadata: [CITATION.cff](CITATION.cff).
 
+## Citing a stamped file
+
+A citation that relies on a timestamp should give the version, the SHA-256 and where the proof is kept. Replace the bracketed parts.
+
+Plain text:
+
+> Author. (Year). *Title* (Version x.y.z). Publisher. [DOI]. SHA-256: [64 characters]. Timestamp proof: [address of the `.ots` file or verification package].
+
+BibTeX:
+
+```bibtex
+@misc{key,
+  author = {Author},
+  title  = {Title},
+  year   = {Year},
+  note   = {Version x.y.z. SHA-256: [64 characters]. Timestamp proof: [address]},
+  doi    = {[DOI]}
+}
+```
+
 ## This release
 
 The SHA-256 of the release ZIP is in the Zenodo description and the GitHub release notes. This release has no timestamp proof or Arweave copy, so the hash does not show when the files existed.

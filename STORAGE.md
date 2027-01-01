@@ -10,6 +10,7 @@ Numbers in square brackets refer to the [references](STANDARDS.md#references).
 3. Spread custodians across organisations and countries.
 4. Prefer deaccession (withdrawal that leaves a public notice) over deletion, so a DOI still resolves.
 5. Never rely on a DOI alone to establish a file's contents.
+6. Give every copy of a release the same licence, and check it after each deposit.
 
 Costs, licences and terms change. Check each platform's current terms before depositing.
 
@@ -34,3 +35,12 @@ The National Library of Australia entries apply to Australian material. Elsewher
 | Local backup [13] | Owner's control | File, proofs, screenshots | Location and date checked | Recalculate hashes |
 
 Private documents: use only OpenTimestamps and storage you control.
+
+## Minimum set
+
+Each copy needs checking every year, so add a platform only if you will keep checking it.
+
+| Document | Minimum | Optional |
+|---|---|---|
+| Public research report or audit | GitHub release, Zenodo DOI, OpenTimestamps proof, one other repository such as the Internet Archive, and local backups in 2 places | Arweave, Harvard Dataverse, Mendeley Data, SSRN or SocArXiv, National edeposit, Software Heritage |
+| Private document | OpenTimestamps proof and backups you control | None |

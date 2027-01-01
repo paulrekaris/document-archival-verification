@@ -89,7 +89,7 @@ Researchers, records and governance staff, auditors, journalists, community orga
 ## Limits
 
 - A timestamp shows that a file existed in a given form by a given time. It does not show that its contents are correct, who wrote it or that it is lawful to publish.
-- Each proof covers one file only.
+- Each proof covers one file only. Stamp the release file. The manifest inside it lists the other files.
 - No copy is guaranteed to stay available. "Permanent storage" means an intention to keep a copy indefinitely, not a promise that any storage system, archive or access point will last [24, 25].
 - Preservation is not independent review.
 - Do not upload personal, confidential or third party material to permanent or public storage.
@@ -113,6 +113,12 @@ python3 scripts/make_manifest.py <folder> <manifest.csv>
 ```
 
 Keep that manifest. If you make it again after a file changes, it records the changed file and the check will pass.
+
+To run the tests on the scripts:
+
+```bash
+python3 -m unittest discover tests
+```
 
 Then follow the [workflow](WORKFLOW.md) to timestamp and store the files.
 
