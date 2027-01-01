@@ -17,7 +17,7 @@ Rekaris, P. (2026). *Document Archival and Timestamp Verification* (Version 1.0.
 }
 ```
 
-Machine readable metadata: [CITATION.cff](CITATION.cff).
+Machine readable metadata: [CITATION.cff](CITATION.cff) [45].
 
 ## Citing a stamped file
 

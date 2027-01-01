@@ -66,7 +66,7 @@ Release types follow [versioning](VERSIONING.md).
 - [ ] **Test the links**, including the DOI and the release download.
 - [ ] **Check a downloaded copy** against the recorded hash. If it does not match, follow the advice on failed checks in Phase 3.
 - [ ] **Complete** `archive-record.md` with identifiers, dates and links [31, 32]. `archive-record.json` holds the same fields for a script to read.
-- [ ] **Record dates and times in UTC,** and note where each came from, such as the block explorer or the platform's own page. Add local time only as a convenience. Platforms show times in different zones, so a date can differ by a day.
+- [ ] **Record dates and times in UTC [46],** and note where each came from, such as the block explorer or the platform's own page. Add local time only as a convenience. Platforms show times in different zones, so a date can differ by a day.
 - [ ] **Assemble the verification package:** the frozen file, a text file with its SHA-256, the pending and upgraded `.ots` proofs, and the completed archive record. Keep it with the release and in your backups, and point citations at it. A citation should also give the hash itself, so the file can be checked if the package is lost.
 - [ ] **Name screenshots** by type and date, for example `bitcoin-timestamp-verification-YYYY-MM-DD.png`.
 - [ ] **Back up** the file, any proofs and screenshots in at least 2 separate locations [13, 18].
