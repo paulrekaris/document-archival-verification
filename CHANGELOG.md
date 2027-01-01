@@ -10,6 +10,8 @@ Changes on the main branch since 1.0.0. They are not yet in a Zenodo version.
 - Added source capture, licence, UTC, version link and hash renewal steps.
 - Added citation examples for stamped files, a minimum set of platforms, a review record and a JSON archive record.
 - Added tests for the scripts.
+- Added a page on when a Bitcoin timestamp adds something a DOI and hash do not, with a comparison against nearby practices.
+- Added guidance on unreachable calendar servers when upgrading a proof.
 
 Commit: [c98b995](https://github.com/paulrekaris/document-archival-verification/commit/c98b995)
 

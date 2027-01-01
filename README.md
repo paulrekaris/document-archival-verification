@@ -12,6 +12,7 @@ Numbers in square brackets refer to the [references](STANDARDS.md#references).
 
 ## Contents
 
+- [When to use it](WHEN-TO-USE.md)
 - [Workflow](WORKFLOW.md)
 - [Check a file](VERIFY.md)
 - [Storage mechanisms](STORAGE.md)
