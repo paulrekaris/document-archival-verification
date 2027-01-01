@@ -17,8 +17,9 @@ Changes on the main branch since 1.0.0. They are not yet in a Zenodo version.
 - Added a reference for the Wayback Machine.
 - Added references for SSRN and Archivematica, and a source for the no fee or account claim.
 - Added references for Citation File Format and RFC 3339 date and time.
+- Added a reference for the Joint Declaration of Data Citation Principles.
 
-Commits: [c98b995](https://github.com/paulrekaris/document-archival-verification/commit/c98b995), [2256b39](https://github.com/paulrekaris/document-archival-verification/commit/2256b39), [ae23ab2](https://github.com/paulrekaris/document-archival-verification/commit/ae23ab2), [14e23a8](https://github.com/paulrekaris/document-archival-verification/commit/14e23a8), [41387b1](https://github.com/paulrekaris/document-archival-verification/commit/41387b1), [83c9a29](https://github.com/paulrekaris/document-archival-verification/commit/83c9a29)
+Commits: [c98b995](https://github.com/paulrekaris/document-archival-verification/commit/c98b995), [2256b39](https://github.com/paulrekaris/document-archival-verification/commit/2256b39), [ae23ab2](https://github.com/paulrekaris/document-archival-verification/commit/ae23ab2), [14e23a8](https://github.com/paulrekaris/document-archival-verification/commit/14e23a8), [41387b1](https://github.com/paulrekaris/document-archival-verification/commit/41387b1), [83c9a29](https://github.com/paulrekaris/document-archival-verification/commit/83c9a29), [4a48099](https://github.com/paulrekaris/document-archival-verification/commit/4a48099), [a2a9b67](https://github.com/paulrekaris/document-archival-verification/commit/a2a9b67)
 
 ### 30 December 2026
 

@@ -21,7 +21,7 @@ Machine readable metadata: [CITATION.cff](CITATION.cff) [45].
 
 ## Citing a stamped file
 
-A citation that relies on a timestamp should give the version, the SHA-256 and where the proof is kept. Replace the bracketed parts.
+A citation that relies on a timestamp should give the version, the SHA-256 and where the proof is kept. The DOI identifies the work, as the data citation principles ask [47]. The hash shows which file was cited, and the proof shows when it existed by. Replace the bracketed parts.
 
 Plain text:
 

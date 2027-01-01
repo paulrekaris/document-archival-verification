@@ -11,6 +11,7 @@
 | PREMIS 3.0 [38] | Fuller preservation metadata than the archive record |
 | Citation File Format 1.2.0 [45] | Machine-readable citation metadata in CITATION.cff |
 | RFC 3339 [46] | Date and time format, in UTC |
+| Joint Declaration of Data Citation Principles [47] | Citing data and other research objects by persistent identifier |
 | NDSA Levels of Digital Preservation [13] | Copies, integrity, control, metadata |
 | DPC Handbook, fixity [27] | Routine integrity checks |
 | NIST IR 8387 [18] | Handling and preserving digital evidence |
@@ -74,5 +75,6 @@ The method is consistent with these. It does not claim certification or full con
 44. Van Garderen, P. (2010). *Archivematica: Lowering the barrier to best-practice digital preservation*. Zenodo. https://zenodo.org/record/5000330
 45. Druskat, S., et al. (n.d.). *Guide to Citation File Format schema version 1.2.0*. https://github.com/citation-file-format/citation-file-format/blob/1.2.0/schema-guide.md
 46. Klyne, G., & Newman, C. (2002). *Date and Time on the Internet: Timestamps* (RFC 3339). https://www.rfc-editor.org/rfc/rfc3339
+47. Data Citation Synthesis Group. (2014). *Joint Declaration of Data Citation Principles*. Martone, M. (Ed.). FORCE11. https://doi.org/10.25490/a97f-egyk
 
 Further reading: Haber, S., & Stornetta, W. S. (1991). How to time-stamp a digital document. https://doi.org/10.1007/BF00196791. Weilbach, W. T., & Motara, Y. M. (2019). Applying distributed ledger technology to digital evidence integrity. https://www.scielo.org.za/j/arj/a/kbrtq3J7PNnBkmYwNzQQYNs/?lang=en
