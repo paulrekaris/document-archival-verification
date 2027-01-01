@@ -60,7 +60,7 @@ Researchers, records and governance staff, auditors, journalists, community orga
 | Version control | Records changes | Git, GitHub | What changed and when? | History can be rewritten; account can be lost |
 | Citable archive | Gives a persistent identifier | Zenodo DOI [7] | Which version is cited? | Subject to repository terms |
 | Data repository | Preserves evidence or datasets | Harvard Dataverse, Mendeley Data [8, 9] | Can the evidence be reused? | Own terms on licensing and removal |
-| Scholarly preprint | Makes work findable | SSRN, SocArXiv | Can it be found and read? | Moderation is not peer review [10] |
+| Scholarly preprint | Makes work findable | SSRN, SocArXiv | Can it be found and read? | Moderation is not peer review [10, 43] |
 | National collection | Preserves material of national value | National Library of Australia: National edeposit and Australian Web Archive [11] | Will a public institution keep it? | Web capture is at the Library's choice |
 | Web capture | Shows what was published | Wayback Machine [42] | What did the page show? | Capture may be incomplete |
 | Source code archive | Preserves repository and history | Software Heritage [12] | Will the code history survive? | Captures only up to the visit |
@@ -73,7 +73,7 @@ Researchers, records and governance staff, auditors, journalists, community orga
 - No single platform, account or country holds the only copy.
 - Citations point to a numbered version, and its hash shows whether a file is that version.
 - A document can be timestamped without being published.
-- Bitcoin timestamping through OpenTimestamps needs no fee or account.
+- Bitcoin timestamping through OpenTimestamps needs no fee or account [2, 3].
 
 ## Risks of not preserving
 
@@ -97,7 +97,7 @@ Researchers, records and governance staff, auditors, journalists, community orga
 - Legal admissibility depends on the jurisdiction and the facts. Get advice if it matters.
 - The method cannot tell whether a file was false or altered before it was hashed.
 - A published hash or proof does not reveal a document, but anyone with a possible copy can test whether it matches.
-- For large or institutional collections, consider a package format or system such as BagIt [37] or Archivematica.
+- For large or institutional collections, consider a package format or system such as BagIt [37] or Archivematica [44].
 
 ## Quick start
 

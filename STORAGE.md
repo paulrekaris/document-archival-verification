@@ -26,7 +26,7 @@ The National Library of Australia entries apply to Australian material. Elsewher
 | Zenodo [7, 23] | Primary citation record | Release | Concept and version DOIs | Open the DOI, compare files |
 | Harvard Dataverse [8, 15] | Research data | Dataset | DOI and version | Download and compare |
 | Mendeley Data [9] | Research data | Dataset | DOI and version | Download and compare |
-| SSRN | Discovery | Paper | Abstract ID, DOI | Open the record |
+| SSRN [43] | Discovery | Paper | Abstract ID, DOI | Open the record |
 | SocArXiv [10] | Discovery | Paper | DOI and version | Open the record |
 | NLA National edeposit [11] | National collection | Publication | Deposit ID | Search Trove |
 | Australian Web Archive | National web capture | Selected by the Library | Capture date and address | Open the capture |
