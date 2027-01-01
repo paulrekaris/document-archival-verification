@@ -25,9 +25,11 @@
 | Open access principles [35] | Free access and reuse |
 | ISO 19011:2026, evidence-based approach [36] | Verifiable evidence, where the documents support an audit |
 
-The method is consistent with these. It does not claim certification or full conformity.
+These are the standards and principles the method relates to. The method has not been assessed against any of them, and it claims no certification.
 
 ## References
+
+The references below relate to particular elements of the method. Their inclusion does not imply that the method implements all provisions of, is consistent with, or conforms to any listed standard or framework.
 
 1. NIST. (2015). *Secure Hash Standard* (FIPS 180-4). https://doi.org/10.6028/NIST.FIPS.180-4
 2. OpenTimestamps. https://opentimestamps.org
